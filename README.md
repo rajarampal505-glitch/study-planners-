@@ -3,7 +3,7 @@
 A browser-based personal study tracker that turns daily study logs into clear weekly progress, subject analytics, and automatic revision alerts—with no login or backend server required.
 
 ## Live Demo
-🔗 **Try the app here:** https://your-username.github.io/studypulse/
+🔗 **Try the app here:** https://rajarampal505-glitch.github.io/study-planners-/
 
 ## Features Implemented
 - **F1 — Add & Validate Entry:** Log study sessions with date, subject, optional topic, minutes studied, and a 1–5 confidence rating. Rejects blank fields, invalid/future dates, and non-positive numbers.
